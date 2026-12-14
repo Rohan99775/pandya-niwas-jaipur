@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ivory: #FAF6F0;
+  --color-sandstone: #F3ECE1;
+  --color-alabaster: #FFFFFF;
+  --color-border-warm: #E5D9C5;
+  --color-terracotta: #B85042;
+  --color-terracotta-deep: #9E3F32;
+  --color-gold: #C59B27;
+  --color-gold-deep: #8A6A12;
+  --color-espresso: #1F1A17;
+  --color-stone: #5C534A;
+
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF6F0;
+    color: #1F1A17;
+  }
+
+  body {
+    background-color: #FAF6F0;
+    color: #1F1A17;
+    font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  }
+}
+
+/* Subtle architectural jaali-inspired warm dot texture */
+.bg-sandstone-pattern {
+  background-color: #F3ECE1;
+  background-image: radial-gradient(rgba(197, 155, 39, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Custom date input styling for warm editorial inputs */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.65;
+  transition: opacity 0.2s ease;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}
+
+/* Focus ring consistency for accessibility */
+:focus-visible {
+  outline: 2px solid #B85042;
+  outline-offset: 2px;
+}
+
+/* Clean hidden scrollbar utility for horizontal carousels */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
